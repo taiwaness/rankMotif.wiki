@@ -1,3 +1,3 @@
-* Why is there a negative sign in the file of "merged_patterns.txt"?
+* **Why is there a negative sign in the file of "merged_patterns.txt"?**
 
-Ans: "merged_patterns.txt" is processed from "clustered_patterns.txt". "clustered_patterns.txt" curated the observed patterns that are enriched in your provided positive sequences. These observed patterns were next aligned together with each other by requiring the same sequence length. The aligned patterns were provided in "merged_patterns.txt" Nevertheless, some of the patterns are reverse complementary to the others. For this kind of patterns, negative sign (-) is annotated in "merged_patterns.txt"ㄡ
+"merged_patterns.txt" is processed from "clustered_patterns.txt". "clustered_patterns.txt" curated the observed patterns that are enriched in your provided positive sequences. These observed patterns were next aligned together with each other by requiring the same sequence length. The aligned patterns were provided in "merged_patterns.txt" Nevertheless, some of the patterns are reverse complementary to the others. For this kind of patterns, negative sign (-) is annotated in "merged_patterns.txt"ㄡ
